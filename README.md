@@ -77,7 +77,7 @@ ipconfig getifaddr en0
 
 ```bash
 git clone <url-do-repo>
-cd api-as-orchestrator
+cd pipeline-orchestrator
 uv sync
 uv run uvicorn worker:app --host 0.0.0.0 --port 8001
 ```
@@ -93,7 +93,7 @@ curl http://localhost:8001/health
 
 ```bash
 git clone <url-do-repo>
-cd api-as-orchestrator
+cd pipeline-orchestrator
 uv sync
 ```
 
