@@ -1,0 +1,11 @@
+[project]
+name = "pipeline-orchestrator"
+version = "1.0.0"
+description = "Template de API para orquestração de pipelines Python via HTTP."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.110.0",
+    "httpx>=0.28.1",
+    "python-dotenv>=1.2.2",
+    "uvicorn>=0.29.0",
+]
